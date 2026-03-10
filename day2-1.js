@@ -4,7 +4,7 @@ const input = fs.readFileSync("input.txt", "utf8");
 // parse each line into an array of numbers
 const reports = input
   .trim()
-  .split(/\r?\n/)
+  .split(/\n/)
   .map((line) => line.trim().split(/\s+/).map(Number));
 
 // each adjacent pair differs by at least 1 and at most 3
